@@ -4,5 +4,5 @@ const WORDS_PER_MINUTE = 200;
 
 export function readingTime(text: string): number {
   const minutes = Math.max(1, Math.ceil(countWords(text) / WORDS_PER_MINUTE));
-  return `${minutes} min`;
+  return minutes;
 }
